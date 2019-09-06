@@ -14,8 +14,8 @@
 [Официальный сайт](https://www.htslib.org/)  
 [Исходные коды](https://github.com/samtools/samtools)  
 
-
-
+### Burrows-Wheeler Aligner (BWA)
+[Контейнер](https://hub.docker.com/r/biocontainers/bwa)
 
 
 
