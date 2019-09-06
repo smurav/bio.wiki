@@ -15,7 +15,8 @@
 [Исходные коды](https://github.com/samtools/samtools)  
 
 ### Burrows-Wheeler Aligner (BWA)
-[Контейнер](https://hub.docker.com/r/biocontainers/bwa)[Dockefile](https://github.com/BioContainers/containers/tree/master/bwa)  
+[Контейнер](https://hub.docker.com/r/biocontainers/bwa) 
+[Dockefile](https://github.com/BioContainers/containers/tree/master/bwa)  
 
 
 
