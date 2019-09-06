@@ -17,6 +17,8 @@
 ### Burrows-Wheeler Aligner (BWA)
 [Контейнер](https://hub.docker.com/r/biocontainers/bwa) 
 [Dockefile](https://github.com/BioContainers/containers/tree/master/bwa)  
+`docker pull biocontainers/bwa:v0.7.17-3-deb_cv1
+`
 
 
 
