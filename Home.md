@@ -10,6 +10,7 @@
 
 ## Инструменты
 ### AdapterRemoval
+[Документация](https://adapterremoval.readthedocs.io/en/latest/)
 [Исходные коды](https://github.com/MikkelSchubert/adapterremoval)
 
 ### SAMtools
