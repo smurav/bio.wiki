@@ -9,6 +9,9 @@
 [Референсный геном](https://www.ncbi.nlm.nih.gov/assembly/?term=GRCh38)  
 
 ## Инструменты
+### AdapterRemoval
+[Исходные коды](https://github.com/MikkelSchubert/adapterremoval)
+
 ### SAMtools
 [Описание](https://ru.wikipedia.org/wiki/SAMtools)  
 [Официальный сайт](https://www.htslib.org/)  
