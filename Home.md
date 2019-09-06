@@ -10,8 +10,9 @@
 
 ## Инструменты
 ### AdapterRemoval
-[Документация](https://adapterremoval.readthedocs.io/en/latest/)
-[Исходные коды](https://github.com/MikkelSchubert/adapterremoval)
+[Документация](https://adapterremoval.readthedocs.io/en/latest/)  
+[Контейнер](https://biocontainers.pro/#/tools/adapterremoval)  
+[Исходные коды](https://github.com/MikkelSchubert/adapterremoval)  
 
 ### SAMtools
 [Описание](https://ru.wikipedia.org/wiki/SAMtools)  
