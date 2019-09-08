@@ -1,0 +1,1 @@
+[Документация](http://bowtie-bio.sourceforge.net/bowtie2/manual.shtml#introduction)
