@@ -5,7 +5,6 @@
 `docker run -ti -v /home/sergey/storage/genome/bwa/:/data --name bwa biocontainers/bwa:v0.7.17-3-deb_cv1 bwa index GCA_000001405.15_GRCh38_full_analysis_set.fna
 `
 
-***
 `[bwa_index] Pack FASTA... 27.18 sec
 [bwa_index] Construct BWT for the packed sequence...
 [BWTIncCreate] textLength=6418915856, availableWord=463658232
@@ -89,3 +88,7 @@
 [main] CMD: bwa index GCA_000001405.15_GRCh38_full_analysis_set.fna
 [main] Real time: 3955.473 sec; CPU: 3836.420 sec
 `
+
+***  
+Выравнивание генома  
+`docker run -ti -v /home/sergey/storage/genome/bwa/:/data --name bwa biocontainers/bwa:v0.7.17-3-deb_cv1 bwa bwasw -t4 GCA_000001405.15_GRCh38_full_analysis_set.fna 8214_S5_R1_001.fastq.gz > 8214_S5_21_001.sam`
