@@ -1,5 +1,6 @@
 ## Данные
-Paired-end  ` <ReadType>PairedEnd</ReadType> в 190805_A00175_0065_AHLJFLDSXX/RunParameters.xml`  
+Paired-end    
+`<ReadType>PairedEnd</ReadType> в 190805_A00175_0065_AHLJFLDSXX/RunParameters.xml`  
 
 ## База знаний
 [Картирование](https://ru.wikipedia.org/wiki/Картирование_коротких_прочтений)  
