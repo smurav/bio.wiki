@@ -1,11 +1,4 @@
-## Данные
-Paired-end    
-`<ReadType>PairedEnd</ReadType> в 190805_A00175_0065_AHLJFLDSXX/RunParameters.xml`  
-
-Адаптеры  
-1. AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
-1. AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT  
-`[Settings] в run65_CSP_pcr_free_genome/CSP_pcr_free_genome.csv`
+## [[Данные]]
 
 ## База знаний
 [Картирование](https://ru.wikipedia.org/wiki/Картирование_коротких_прочтений)  
