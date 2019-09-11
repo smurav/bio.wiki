@@ -7,4 +7,4 @@
 [Видео №2](https://www.coursera.org/learn/bioinformatika/lecture/saTiH/provierka-kachiestva-fastqc-quality-check-fastqc)  
 [Контейнер](https://hub.docker.com/r/biocontainers/fastqc)  
 
-``
+`docker run -ti -v /home/sergey/storage/bio/fastqc/:/data --name fastqc biocontainers/fastqc:v0.11.5_cv4 fastqc --help`
