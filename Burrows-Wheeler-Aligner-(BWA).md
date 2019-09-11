@@ -91,4 +91,4 @@
 
 ***  
 Выравнивание генома  
-`docker run -ti -v /home/sergey/storage/genome/bwa/:/data --name bwa biocontainers/bwa:v0.7.17-3-deb_cv1 bwa bwasw -t4 GCA_000001405.15_GRCh38_full_analysis_set.fna 8214_S5_R1_001.fastq.gz > 8214_S5_21_001.sam`
+`docker run -ti -v /home/sergey/storage/genome/bwa/:/data --name bwa biocontainers/bwa:v0.7.17-3-deb_cv1 bwa bwasw -t7 GCA_000001405.15_GRCh38_full_analysis_set.fna -–log-driver json-file --log-opt max-size=10m 8214_S5_R1_001.fastq.gz > 8214_S5_21_001.sam`
