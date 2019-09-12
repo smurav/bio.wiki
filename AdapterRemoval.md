@@ -17,5 +17,5 @@ Processed a total of 1,281,042,054 reads in 6:56:28.6s; 51,000 reads per second 
 `  
 
 ### Удаление адаптеров и индексов
-`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/adapters/:/data --name adapters quay.io/biocontainers/adapterremoval:2.3.1--hf3e9acd_0 AdapterRemoval --file1 /data/8214_S5_R1_001.fastq.gz --file2 /data/8214_S5_R2_001.fastq.gz --basename /data/8214 --trimns --trimqualities --collapse --gzip --threads 8 --adapter1 AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter2 AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT --barcode-list 8214_barcodes.txt
+`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/adapters/:/data --name adapters quay.io/biocontainers/adapterremoval:2.3.1--hf3e9acd_0 AdapterRemoval --file1 /data/8214_S5_R1_001.fastq.gz --file2 /data/8214_S5_R2_001.fastq.gz --basename /data/8214 --trimns --trimqualities --collapse --gzip --threads 8 --adapter1 AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter2 AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT --barcode-list /data/8214_barcodes.txt
 `  
