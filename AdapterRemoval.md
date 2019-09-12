@@ -7,7 +7,7 @@
 `
 
 ### Удаление адаптеров
-`docker run -ti -v /home/sergey/storage/genome/adapters/:/data --name adapters quay.io/biocontainers/adapterremoval:2.3.1--hf3e9acd_0 AdapterRemoval --file1 /data/8214_S5_R1_001.fastq.gz --file2 /data/8214_S5_R2_001.fastq.gz --basename /data/8214_S5 --trimns --trimqualities --collapse --gzip --threads 8 --adapter1 AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter2 AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+`docker run -ti -v /home/sergey/storage/bio/adapters/:/data --name adapters quay.io/biocontainers/adapterremoval:2.3.1--hf3e9acd_0 AdapterRemoval --file1 /data/8214_S5_R1_001.fastq.gz --file2 /data/8214_S5_R2_001.fastq.gz --basename /data/8214_S5 --trimns --trimqualities --collapse --gzip --threads 8 --adapter1 AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter2 AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
 `  
 `
 Trimming paired end reads ...
