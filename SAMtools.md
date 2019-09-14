@@ -9,10 +9,13 @@ SAMtools — это набор утилит для обработки корот
 ### Преобразование SAM в BAM
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name bam biocontainers/samtools:v1.7.0_cv4 samtools view -F 4 -b 102551_S18_L001.sam -o 102551_S18_L001.bam
 `
-### Индексирование BAM
-`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name bai biocontainers/samtools:v1.7.0_cv4 samtools index 102551_S18_L001.bam 102551_S18_L001.bai
-`
 
 ### Сортировка BAM
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name sort biocontainers/samtools:v1.7.0_cv4 samtools sort -o 102551_S18_L001.sorted.bam 102551_S18_L001.bam
 `
+
+### Индексирование BAM
+`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name bai biocontainers/samtools:v1.7.0_cv4 samtools index 102551_S18_L001.bam 102551_S18_L001.bai
+`
+
+
