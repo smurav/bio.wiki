@@ -9,6 +9,7 @@
 
 ## Методики
 [WGS/WES Mapping to Variant Calls](http://www.htslib.org/workflow/#mapping_to_variant)  
+[Evaluating the quality of a variant callset](https://software.broadinstitute.org/gatk/documentation/article?id=6308)
 
 ## Источники
 [Референсный геном](https://www.ncbi.nlm.nih.gov/assembly/?term=GRCh38)  
