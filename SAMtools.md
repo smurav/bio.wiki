@@ -25,6 +25,10 @@ SAMtools — это набор утилит для обработки корот
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name flagstat biocontainers/samtools:v1.7.0_cv4 samtools flagstat 102551_S18_L001.sorted.bam > 02551_S18_L001.sorted.flagstat
 `
 
+### Статистика по индексу
+`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name idxstats biocontainers/samtools:v1.7.0_cv4 samtools idxstats 102551_S18_L001.sorted.bam > 02551_S18_L001.sorted.idxstats
+`
+
 ### Удаление дупликаций
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name rmdup biocontainers/samtools:v1.7.0_cv4 samtools rmdup 102551_S18_L001.sorted.bam 102551_S18_L001.rmdup.bam
 `
