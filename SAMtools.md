@@ -30,5 +30,5 @@ SAMtools — это набор утилит для обработки корот
 `
 
 ### Оценка глубины секвенирования
-`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name depth biocontainers/samtools:v1.7.0_cv4 samtools depth102551_S18_L001.rmdup.bam
+`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name depth biocontainers/samtools:v1.7.0_cv4 samtools depth 102551_S18_L001.rmdup.bam
 `
