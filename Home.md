@@ -3,6 +3,7 @@
 ## Источники
 [Референсный геном](https://www.ncbi.nlm.nih.gov/assembly/?term=GRCh38)  
 [Human Variation Sets](https://www.ncbi.nlm.nih.gov/variation/docs/human_variation_vcf/)
+[IPD-IMGT/HLA Database](https://www.ebi.ac.uk/ipd/imgt/hla/)
 
 ## Методики
 [WGS/WES Mapping to Variant Calls](http://www.htslib.org/workflow/#mapping_to_variant)  
