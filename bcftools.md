@@ -17,14 +17,3 @@
     # TSTV, transitions/transversions:
     # TSTV  [2]id   [3]ts   [4]tv   [5]ts/tv    [6]ts (1st ALT) [7]tv (1st ALT) [8]ts/tv (1st ALT)
     TSTV    0       2124971 1024611 2.07        2124680         1024081         2.07
-
-### [Useful metrics](https://samtools.github.io/bcftools/howtos/variant-calling.html)
-
-* sequencing depth (DP bigger than twice the average depth indicates problematic regions and is often enriched for artefacts)
-* the minimum number of high-quality non-reference reads
-* proximity to indels (bcftools filter -g)
-
-`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name vcf biocontainers/bcftools:v1.9-1-deb_cv1 /bin/bash -c "bcftools filter -sLowQual -g3 -G10 
-    -e'%QUAL<10 || (RPB<0.1 && %QUAL<15) || (AC<2 && %QUAL<15) || %MAX(DV)<=3 || %MAX(DV)/%MAX(DP)<=0.3' 
-    102551_S18_L001.vcf"
-`  
