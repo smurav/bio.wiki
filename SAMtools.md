@@ -38,5 +38,5 @@ SAMtools — это набор утилит для обработки корот
 `  
 
 [SAMtools: get breadth of coverage](http://www.metagenomics.wiki/tools/samtools/breadth-of-coverage)  
-`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name depth biocontainers/samtools:v1.7.0_cv4 /bin/bash -c "samtools mpileup mapping_result_sorted.bam | awk '$4>=20' | wc -l"`  
+`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name depth biocontainers/samtools:v1.7.0_cv4 /bin/bash -c "samtools mpileup 102551_S18_L001.sorted.bam | awk '$4>=20' | wc -l"`  
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name depth biocontainers/samtools:v1.7.0_cv4 /bin/bash -c "samtools mpileup mapping_result_sorted.bam | awk '$4>=20' | wc -l"`
