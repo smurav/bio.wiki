@@ -17,3 +17,7 @@
     # TSTV, transitions/transversions:
     # TSTV  [2]id   [3]ts   [4]tv   [5]ts/tv    [6]ts (1st ALT) [7]tv (1st ALT) [8]ts/tv (1st ALT)
     TSTV    0       2124971 1024611 2.07        2124680         1024081         2.07
+
+### Определение пола
+`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name sex biocontainers/bcftools:v1.9-1-deb_cv1 bcftools +guess-ploidy 102551_S18_L001.vcf`  
+    102551_S18_L001.sorted.bam	F
