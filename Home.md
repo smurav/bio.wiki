@@ -1,5 +1,9 @@
 ## [[Данные]]
 
+## Источники
+[Референсный геном](https://www.ncbi.nlm.nih.gov/assembly/?term=GRCh38)  
+[Human Variation Sets](https://www.ncbi.nlm.nih.gov/variation/docs/human_variation_vcf/)
+
 ## База знаний
 [Картирование](https://ru.wikipedia.org/wiki/Картирование_коротких_прочтений)  
 [Однонуклеотидный полиморфизм (Single nucleotide polymorphism, SNP)](https://ru.wikipedia.org/wiki/%D0%9E%D0%B4%D0%BD%D0%BE%D0%BD%D1%83%D0%BA%D0%BB%D0%B5%D0%BE%D1%82%D0%B8%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D0%BB%D0%B8%D0%BC%D0%BE%D1%80%D1%84%D0%B8%D0%B7%D0%BC)
@@ -10,9 +14,6 @@
 ## Методики
 [WGS/WES Mapping to Variant Calls](http://www.htslib.org/workflow/#mapping_to_variant)  
 [Evaluating the quality of a variant callset](https://software.broadinstitute.org/gatk/documentation/article?id=6308)
-
-## Источники
-[Референсный геном](https://www.ncbi.nlm.nih.gov/assembly/?term=GRCh38)  
 
 ## [[Инструменты]]
 
