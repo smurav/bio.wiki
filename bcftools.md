@@ -8,7 +8,8 @@
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name stats biocontainers/bcftools:v1.9-1-deb_cv1 bcftools stats 102551_S18_L001.vcf
 `
 
-### Фильтрация
+### [Транзиции и трансверсии](https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%86%D0%B8%D1%8F)
+
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name vcf_filter biocontainers/bcftools:v1.9-1-deb_cv1 /bin/bash -c "bcftools filter -i'%QUAL>20' 102551_S18_L001.vcf | bcftools stats | grep TSTV"
 `  
 
