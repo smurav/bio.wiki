@@ -19,11 +19,9 @@
 
 ### [Useful metrics](https://samtools.github.io/bcftools/howtos/variant-calling.html)
 
-sequencing depth (DP bigger than twice the average depth indicates problematic regions and is often enriched for artefacts)
-
-the minimum number of high-quality non-reference reads
-
-proximity to indels (bcftools filter -g)
+* sequencing depth (DP bigger than twice the average depth indicates problematic regions and is often enriched for artefacts)
+* the minimum number of high-quality non-reference reads
+* proximity to indels (bcftools filter -g)
 
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name vcf biocontainers/bcftools:v1.9-1-deb_cv1 /bin/bash -c "bcftools filter -sLowQual -g3 -G10 
     -e'%QUAL<10 || (RPB<0.1 && %QUAL<15) || (AC<2 && %QUAL<15) || %MAX(DV)<=3 || %MAX(DV)/%MAX(DP)<=0.3' 
