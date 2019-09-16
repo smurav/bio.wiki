@@ -21,4 +21,4 @@
 ### Определение пола
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name sex biocontainers/bcftools:v1.9-1-deb_cv1 bcftools +guess-ploidy 102551_S18_L001.vcf`  
 
-     102551_S18_L001.sorted.bam	F
+    102551_S18_L001.sorted.bam	F
