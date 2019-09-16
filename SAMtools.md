@@ -38,3 +38,5 @@ SAMtools — это набор утилит для обработки корот
 `   
 
 [CollectAlignmentSummaryMetrics (Picard)](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.7.0/picard_analysis_CollectAlignmentSummaryMetrics.php)
+`
+docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest java -jar picard.jar CollectAlignmentSummaryMetrics R=reference_sequence.fasta          I=102551_S18_L001.rmdup.bam O=AlignmentSummaryMetrics.txt`
