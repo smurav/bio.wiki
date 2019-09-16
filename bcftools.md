@@ -11,3 +11,7 @@
 ### Фильтрация
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name vcf_filter biocontainers/bcftools:v1.9-1-deb_cv1 /bin/bash -c "bcftools filter -i'%QUAL>20' 102551_S18_L001.vcf | bcftools stats | grep TSTV"
 `  
+
+	# TSTV, transitions/transversions:
+	# TSTV	[2]id	[3]ts	[4]tv	[5]ts/tv	[6]ts (1st ALT)	[7]tv (1st ALT) [8]ts/tv (1st ALT)
+	TSTV	0		2124971	1024611	2.07		2124680	1		024081		    2.07
