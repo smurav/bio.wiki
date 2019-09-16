@@ -7,3 +7,7 @@
 ### Статистика
 `docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name stats biocontainers/bcftools:v1.9-1-deb_cv1 bcftools stats 102551_S18_L001.vcf
 `
+
+### Фильтрация
+`docker run -ti -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name variants biocontainers/bcftools:v1.9-1-deb_cv1 /bin/bash -c "filter -i'%QUAL>20' 102551_S18_L001.vcf | bcftools stats | grep TSTV"
+`  
