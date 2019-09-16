@@ -13,5 +13,5 @@
 `  
 
 	# TSTV, transitions/transversions:
-	# TSTV	[2]id	[3]ts	[4]tv	[5]ts/tv	[6]ts (1st ALT)	[7]tv (1st ALT) [8]ts/tv (1st ALT)
-	TSTV	0		2124971	1024611	2.07		2124680	1		024081		    2.07
+	# TSTV	[2]id	[3]ts	[4]tv	[5]ts/tv	[6]ts (1st ALT)	[7]tv (1st ALT)[8]ts/tv (1st ALT)
+	TSTV	0	2124971	1024611	2.07	2124680	1024081	2.07
