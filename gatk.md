@@ -50,3 +50,34 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 `
 docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk CollectWgsMetrics -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -I /data/102551_S18_L001.srt.rd.rg.rs.bam -O /data/102551_S18_L001.srt.rd.rg.rs.WgsMetrics.txt`
 
+|Метрика|Значение|Описание|
+|:---:|:---:|:---:|
+|GENOME_TERRITORY|3035564573|The number of non-N bases in the genome reference over which coverage will be evaluated.|
+|MEAN_COVERAGE|8.788344|The mean coverage in bases of the genome territory, after all filters are applied.|
+|SD_COVERAGE|4.468303|The standard deviation of coverage of the genome after all filters are applied.|
+|MEDIAN_COVERAGE|9|The median coverage in bases of the genome territory, after all filters are applied.|
+|MAD_COVERAGE|3|The median absolute deviation of coverage of the genome after all filters are applied.|
+|PCT_EXC_ADAPTER|0||
+|PCT_EXC_MAPQ|0.10257|The fraction of aligned bases that were filtered out because they were in reads with low mapping quality (default is < 20).|
+|PCT_EXC_DUPE|0|The fraction of aligned bases that were filtered out because they were in reads marked as duplicates.|
+|PCT_EXC_UNPAIRED|0|The fraction of aligned bases that were filtered out because they were in reads without a mapped mate pair.|
+|PCT_EXC_BASEQ|0.025339|The fraction of aligned bases that were filtered out because they were of low base quality (default is < 20).|
+|PCT_EXC_OVERLAP|0.012143|The fraction of aligned bases that were filtered out because they were the second observation from an insert with overlapping reads.|
+|PCT_EXC_CAPPED|0.000627|The fraction of aligned bases that were filtered out because they would have raised coverage above the capped value (default cap = 250x).|
+|PCT_EXC_TOTAL|0.140678|The total fraction of aligned bases excluded due to all filters.|
+|PCT_1X|0.904929|The fraction of bases that attained at least 1X sequence coverage in post-filtering bases.|
+|PCT_5X|0.850055|The fraction of bases that attained at least 5X sequence coverage in post-filtering bases.|
+|PCT_10X|0.46103|The fraction of bases that attained at least 10X sequence coverage in post-filtering bases.|
+|PCT_15X|0.078988|The fraction of bases that attained at least 15X sequence coverage in post-filtering bases.|
+|PCT_20X|0.004674|The fraction of bases that attained at least 20X sequence coverage in post-filtering bases.|
+|PCT_25X|0.000362|The fraction of bases that attained at least 25X sequence coverage in post-filtering bases.|
+|PCT_30X|0.000171|The fraction of bases that attained at least 30X sequence coverage in post-filtering bases.|
+|PCT_40X|0.000077|The fraction of bases that attained at least 40X sequence coverage in post-filtering bases.|
+|PCT_50X|0.000042|The fraction of bases that attained at least 50X sequence coverage in post-filtering bases.|
+|PCT_60X|0.000028|The fraction of bases that attained at least 60X sequence coverage in post-filtering bases.|
+|PCT_70X|0.000023|The fraction of bases that attained at least 70X sequence coverage in post-filtering bases.|
+|PCT_80X|0.00002|The fraction of bases that attained at least 80X sequence coverage in post-filtering bases.|
+|PCT_90X|0.000018|The fraction of bases that attained at least 90X sequence coverage in post-filtering bases.|
+|PCT_100X|0.000016|The fraction of bases that attained at least 100X sequence coverage in post-filtering bases.|
+|HET_SNP_SENSITIVITY|0.857469|The theoretical HET SNP sensitivity.|
+|HET_SNP_Q|8|The Phred Scaled Q Score of the theoretical HET SNP sensitivity.|
