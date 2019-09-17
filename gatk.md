@@ -32,6 +32,11 @@ Genome Analysis Toolkit
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk BuildBamIndex -I /data/102551_S18_L001.final.bam -O /data/102551_S18_L001.final.bai -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna > 102551_S18_L001.final.BuildBamIndex.log`
 
 ***
+### Перевыравнивание
+[Local Realignment around Indels](https://software.broadinstitute.org/gatk/documentation/article.php?id=38)  
+
+
+***
 
 ### [CollectAlignmentSummaryMetrics](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.7.0/picard_analysis_CollectAlignmentSummaryMetrics.php)  
 `
