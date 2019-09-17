@@ -46,3 +46,7 @@ Genome Analysis Toolkit
 `
 docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk CollectAlignmentSummaryMetrics -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -I /data/102551_S18_L001.srt.rd.rg.bam -O /data/102551_S18_L001.srt.rd.rg.AlignmentSummaryMetrics.txt`
 
+### [CollectWgsMetrics](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.0.0/picard_analysis_CollectWgsMetrics.php)
+`
+docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk CollectWgsMetrics -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -I /data/102551_S18_L001.srt.rd.rg.rms.bam -O /data/102551_S18_L001.srt.rd.rg.rms.WgsMetrics.txt`
+
