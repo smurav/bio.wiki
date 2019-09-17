@@ -6,6 +6,12 @@ Genome Analysis Toolkit
 ### [ValidateSamFile](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.1.1/picard_sam_ValidateSamFile.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk ValidateSamFile -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -I /data/102551_S18_L001.sorted.bam -M SUMMARY > 102551_S18_L001.sorted.ValidateSamFile.log`
 
+	Error Type	                  Count
+	ERROR:MATE_NOT_FOUND	          970496
+	ERROR:MISSING_READ_GROUP	  1
+	WARNING:RECORD_MISSING_READ_GROUP 235534106
+
+
 ### [MarkDuplicates](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.4.0/picard_sam_markduplicates_MarkDuplicates.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk MarkDuplicates -I /data/102551_S18_L001.sorted.bam -O /data/102551_S18_L001.srt.rd.bam --REMOVE_DUPLICATES -M 102551_S18_L001.srt.rd.MarkDuplicatesMetrics.txt > 102551_S18_L001.sorted.MarkDuplicates.log`
 
