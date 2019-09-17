@@ -3,7 +3,7 @@ Genome Analysis Toolkit
 [Домашняя страница](https://software.broadinstitute.org/gatk/)   
 [Контейнер](https://hub.docker.com/r/broadinstitute/gatk/)  
 
-### [ValidateSamFile]()
+### [ValidateSamFile]
 (https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.1.1/picard_sam_ValidateSamFile.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk ValidateSamFile -I /data/102551_S18_L001.sorted.bam -M SUMMARY`
 
