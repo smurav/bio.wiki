@@ -26,15 +26,15 @@ Genome Analysis Toolkit
     ERROR:MATE_NOT_FOUND 663303
 
 
-### [FixMateInformation](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.8.1/picard_sam_FixMateInformation.php)
+-### [FixMateInformation](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.8.1/picard_sam_FixMateInformation.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk FixMateInformation -I /data/102551_S18_L001.srt.rd.rg.bam -O /data/102551_S18_L001.srt.rd.rg.fm.bam --TMP_DIR /data/tmp > 102551_S18_L001.srt.rd.rg.FixMateInformation.log`
 
 	Error Type           Count
-	ERROR:MATE_NOT_FOUND 663303
+	ERROR:MATE_NOT_FOUND 663303-
 
 
 ### [DepthOfCoverage](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_coverage_DepthOfCoverage.php)  
-`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk GenomeAnalysisTK -T DepthOfCoverage -I /data/102551_S18_L001.srt.rd.rg.fm.bam -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -o /data/102551_S18_L001.srt.rd.rg.fm.DepthOfCoverage > 102551_S18_L001.srt.rd.rg.fm.DepthOfCoverage.log`
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk GenomeAnalysisTK -T DepthOfCoverage -I /data/102551_S18_L001.srt.rd.rg.bam -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -o /data/102551_S18_L001.srt.rd.rg.DepthOfCoverage > 102551_S18_L001.srt.rd.rg.DepthOfCoverage.log`
 
 ### [BuildBamIndex](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.beta.6/picard_sam_BuildBamIndex.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk BuildBamIndex -I /data/102551_S18_L001.final.bam -O /data/102551_S18_L001.final.bai -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna > 102551_S18_L001.final.BuildBamIndex.log`
