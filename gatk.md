@@ -22,7 +22,7 @@ Genome Analysis Toolkit
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk AddOrReplaceReadGroups -I /data/102551_S18_L001.srt.rd.bam -O /data/102551_S18_L001.srt.rd.rg.bam --RGDT 05-08-2019 --RGID 10255-1 --RGSM 10255-1 --RGLB "TruSeq DNA PCR-Free" --RGPL Illumina --RGPM "NovaSeq 6000" --RGPU A00175 > 102551_S18_L001.srt.rd.AddOrReplaceReadGroups.log`
 
 ### [FixMateInformation](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.8.1/picard_sam_FixMateInformation.php)
-`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk FixMateInformation -I /data/102551_S18_L001.srt.rd.rg.bam -O /data/102551_S18_L001.srt.rd.rg.fm.bam > 102551_S18_L001.srt.rd.rg.MarkDuplicates.log`
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk FixMateInformation -I /data/102551_S18_L001.srt.rd.rg.bam -O /data/102551_S18_L001.srt.rd.rg.fm.bam > 102551_S18_L001.srt.rd.rg.FixMateInformation.log`
 
 ### [BuildBamIndex](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.beta.6/picard_sam_BuildBamIndex.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk BuildBamIndex -I /data/102551_S18_L001.final.bam -O /data/102551_S18_L001.final.bai -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna > 102551_S18_L001.final.BuildBamIndex.log`
