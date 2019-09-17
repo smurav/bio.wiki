@@ -15,6 +15,9 @@ Genome Analysis Toolkit
 ### [MarkDuplicates](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.4.0/picard_sam_markduplicates_MarkDuplicates.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk MarkDuplicates -I /data/102551_S18_L001.sorted.bam -O /data/102551_S18_L001.srt.rd.bam --REMOVE_DUPLICATES -M 102551_S18_L001.srt.rd.MarkDuplicatesMetrics.txt > 102551_S18_L001.sorted.MarkDuplicates.log`
 
+	INFO	2019-09-17 06:51:24	MarkDuplicates	Marking 14451859 records as duplicates.
+	INFO	2019-09-17 06:51:24	MarkDuplicates	Found 1440358 optical duplicate clusters.
+
 ### [AddOrReplaceReadGroups](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.0.0/picard_sam_AddOrReplaceReadGroups.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk AddOrReplaceReadGroups -I /data/102551_S18_L001.srt.rd.bam -O /data/102551_S18_L001.srt.rd.rg.bam --RGDT 05-08-2019 --RGID 10255-1 --RGSM 10255-1 --RGLB "TruSeq DNA PCR-Free" --RGPL Illumina --RGPM "NovaSeq 6000" --RGPU A00175 > 102551_S18_L001.srt.rd.AddOrReplaceReadGroups.log`
 
