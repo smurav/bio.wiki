@@ -51,7 +51,7 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk CollectWgsMetrics -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -I /data/102551_S18_L001.srt.rd.rg.rs.bam -O /data/102551_S18_L001.srt.rd.rg.rs.WgsMetrics.txt`
 
 |Метрика|Значение|Описание|
-|---:|:---:|:---|
+|:---|:---:|:---|
 |GENOME_TERRITORY|3035564573|The number of non-N bases in the genome reference over which coverage will be evaluated.|
 |MEAN_COVERAGE|8.788344|The mean coverage in bases of the genome territory, after all filters are applied.|
 |SD_COVERAGE|4.468303|The standard deviation of coverage of the genome after all filters are applied.|
