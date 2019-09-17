@@ -24,9 +24,12 @@ Genome Analysis Toolkit
 ### [FixMateInformation](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.8.1/picard_sam_FixMateInformation.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk FixMateInformation -I /data/102551_S18_L001.srt.rd.rg.bam -O /data/102551_S18_L001.srt.rd.rg.fm.bam > 102551_S18_L001.srt.rd.rg.MarkDuplicates.log`
 
+### [BuildBamIndex](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.beta.6/picard_sam_BuildBamIndex.php)
+docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk BuildBamIndex -I /data/102551_S18_L001.final.bam -O /data/102551_S18_L001.final.bai -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna > 102551_S18_L001.final.BuildBamIndex.log
+
+***
+
 ### [CollectAlignmentSummaryMetrics](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.7.0/picard_analysis_CollectAlignmentSummaryMetrics.php)  
 `
 docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk CollectAlignmentSummaryMetrics -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -I /data/102551_S18_L001.srt.rd.rg.bam -O /data/102551_S18_L001.srt.rd.rg.AlignmentSummaryMetrics.txt`
 
-### [BuildBamIndex](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.beta.6/picard_sam_BuildBamIndex.php)
-docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk BuildBamIndex -I /data/102551_S18_L001.final.bam -O /data/102551_S18_L001.final.bai -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna > 102551_S18_L001.final.BuildBamIndex.log
