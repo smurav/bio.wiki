@@ -21,6 +21,11 @@ Genome Analysis Toolkit
 ### [AddOrReplaceReadGroups](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.0.0/picard_sam_AddOrReplaceReadGroups.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk AddOrReplaceReadGroups -I /data/102551_S18_L001.srt.rd.bam -O /data/102551_S18_L001.srt.rd.rg.bam --RGDT 05-08-2019 --RGID 10255-1 --RGSM 10255-1 --RGLB "TruSeq DNA PCR-Free" --RGPL Illumina --RGPM "NovaSeq 6000" --RGPU A00175 > 102551_S18_L001.srt.rd.AddOrReplaceReadGroups.log`
 
+
+    Error Type           Count
+    ERROR:MATE_NOT_FOUND 663303
+
+
 ### [FixMateInformation](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.8.1/picard_sam_FixMateInformation.php)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name gatk -it broadinstitute/gatk:latest gatk FixMateInformation -I /data/102551_S18_L001.srt.rd.rg.bam -O /data/102551_S18_L001.srt.rd.rg.fm.bam --TMP_DIR /data/tmp > 102551_S18_L001.srt.rd.rg.FixMateInformation.log`
 
