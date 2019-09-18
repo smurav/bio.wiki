@@ -81,3 +81,7 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 |PCT_100X|0.000016|The fraction of bases that attained at least 100X sequence coverage in post-filtering bases.|
 |HET_SNP_SENSITIVITY|0.857469|The theoretical HET SNP sensitivity.|
 |HET_SNP_Q|8|The Phred Scaled Q Score of the theoretical HET SNP sensitivity.|
+
+***
+### [VariantAnnotator](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_annotator_VariantAnnotator.php)  
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name ann -it broadinstitute/gatk:latest gatk VariantAnnotator -I 102551_S18_L001.srt.rd.rg.bam -O 102551_S18_L001.vcf -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -o 102551_S18_L001.srt.rd.rg.ann.vcf -A Coverage --dbsnp clinvar_20190909.vcf.gz`
