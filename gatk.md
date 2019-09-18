@@ -86,8 +86,7 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 ## Аннотирование
 
 ### [Подготовка индекса](https://gatkforums.broadinstitute.org/gatk/discussion/1601/how-can-i-prepare-a-fasta-file-to-use-as-reference)
-java -jar CreateSequenceDictionary.jar R= Homo_sapiens_assembly18.fasta O= Homo_sapiens_assembly18.dict
-`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name dict -it broadinstitute/gatk:latest gatk CreateSequenceDictionary -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -O -R /data/GCA_000001405.15_GRCh38_full_analysis_set.dict`
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name dict -it broadinstitute/gatk:latest gatk CreateSequenceDictionary -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -O /data/GCA_000001405.15_GRCh38_full_analysis_set.dict`
 
 ### [VariantAnnotator](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_annotator_VariantAnnotator.php)  
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name ann -it broadinstitute/gatk:latest gatk VariantAnnotator -I 102551_S18_L001.srt.rd.rg.bam -V 102551_S18_L001.vcf -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -O 102551_S18_L001.srt.rd.rg.ann.vcf -A Coverage --dbsnp clinvar_20190909.vcf.gz`
