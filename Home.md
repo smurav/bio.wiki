@@ -9,6 +9,7 @@
 [WGS/WES Mapping to Variant Calls](http://www.htslib.org/workflow/#mapping_to_variant)  
 [Evaluating the quality of a variant callset](https://software.broadinstitute.org/gatk/documentation/article?id=6308)  
 [An open-source analysis pipeline to detect germline or somatic variants from whole genome or targeted sequencing](https://hub.docker.com/r/maxulysse/snpeff)  
+[Variant calling](https://genomics.sschmeier.com/ngs-variantcalling/index.html)
 
 ## База знаний
 [Картирование](https://ru.wikipedia.org/wiki/Картирование_коротких_прочтений)  
