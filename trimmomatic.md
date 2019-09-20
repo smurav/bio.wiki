@@ -1,3 +1,5 @@
+A flexible read trimming tool for Illumina NGS data  
+
 [Домашняя страница](http://www.usadellab.org/cms/?page=trimmomatic)  
 [Контейнер](https://hub.docker.com/r/comics/trimmomatic/)  
 
