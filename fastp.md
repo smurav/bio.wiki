@@ -4,4 +4,4 @@ An ultra-fast all-in-one FASTQ preprocessor
 [Исходный код](https://github.com/OpenGene/fastp)  
 [Контейнер](https://hub.docker.com/r/pgcbioinfo/fastp)  
 
-`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name fastp pgcbioinfo/fastp fastp -i /data/102551_S18_L001_R1_001.fastq.gz -I /data/102551_S18_L001_R2_001.fastq.gz -o /data/102551_S18_L001_R1_001.fp.fq.gz -f 6 -t 4 -O /data/102551_S18_L001_R2_001.fp.fq.gz --adapter_sequence=AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter_sequence_r2=AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT --index1=CCAAGTCT	--index2=AAGGATGA -c -g -x`  
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name fastp pgcbioinfo/fastp fastp -i /data/102551_S18_L001_R1_001.fastq.gz -I /data/102551_S18_L001_R2_001.fastq.gz -o /data/102551_S18_L001_R1_001.fp.fq.gz -f 6 -t 4 -O /data/102551_S18_L001_R2_001.fp.fq.gz --adapter_sequence=AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter_sequence_r2=AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT --index1=CCAAGTCT	--index2=AAGGATGA -c -g -x -p`  
