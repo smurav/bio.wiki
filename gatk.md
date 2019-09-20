@@ -88,5 +88,9 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 ### [Подготовка индекса](https://gatkforums.broadinstitute.org/gatk/discussion/1601/how-can-i-prepare-a-fasta-file-to-use-as-reference)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name dict -it broadinstitute/gatk:latest gatk CreateSequenceDictionary -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -O /data/GCA_000001405.15_GRCh38_full_analysis_set.dict`
 
+### [IndexFeatureFile](https://software.broadinstitute.org/gatk/documentation/tooldocs/4.0.3.0/org_broadinstitute_hellbender_tools_IndexFeatureFile.php)
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name tbi -it broadinstitute/gatk:latest gatk IndexFeatureFile -F /data/102551_S18_L001.ht2.srt.rd.rg.vcf.gz -O /data/102551_S18_L001.ht2.srt.rd.rg.vcf.gz.tbi`
+
 ### [VariantAnnotator](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_annotator_VariantAnnotator.php)  
-`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name ann -it broadinstitute/gatk:latest gatk VariantAnnotator -I 102551_S18_L001.srt.rd.rg.bam -V 102551_S18_L001.vcf -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -O 102551_S18_L001.srt.rd.rg.ann.vcf -A Coverage --dbsnp clinvar_20190909.vcf.gz`
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name ann -it broadinstitute/gatk:latest gatk VariantAnnotator -I /data/102551_S18_L001.ht2.srt.rd.rg.bam -V /data/102551_S18_L001.ht2.srt.rd.rg.vcf.gz -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -O /data/102551_S18_L001.ht2.srt.rd.rg.ann.vcf -A Coverage --dbsnp /data/clinvar_20190909.vcf.gz
+`
