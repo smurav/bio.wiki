@@ -96,4 +96,4 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 `
 
 ### [Анализ аннотаций](https://samtools.github.io/bcftools/howtos/plugin.split-vep.html)  
-`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name vep biocontainers/bcftools:v1.9-1-deb_cv1 bcftools bcftools +split-vep /data/102551_S18_L001.ht2.srt.rd.rg.ann.vcf -A tab -Ov -o data/102551_S18_L001.ht2.srt.rd.rg.ann.vep`
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name vep biocontainers/bcftools:v1.9-1-deb_cv1 bcftools bcftools +split-vep /data/102551_S18_L001.ht2.srt.rd.rg.ann.vcf -A tab -Ov -o /data/102551_S18_L001.ht2.srt.rd.rg.ann.vep`
