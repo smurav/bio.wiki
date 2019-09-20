@@ -94,3 +94,6 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 ### [VariantAnnotator](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_annotator_VariantAnnotator.php)  
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name ann -it broadinstitute/gatk:latest gatk VariantAnnotator -I /data/102551_S18_L001.ht2.srt.rd.rg.bam -V /data/102551_S18_L001.ht2.srt.rd.rg.vcf.gz -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -O /data/102551_S18_L001.ht2.srt.rd.rg.ann.vcf -A Coverage --dbsnp /data/clinvar_20190909.vcf.gz
 `
+
+### [Анализ аннотаций](https://samtools.github.io/bcftools/howtos/plugin.split-vep.html)  
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name sex biocontainers/bcftools:v1.9-1-deb_cv1 bcftools bcftools +split-vep /data/102551_S18_L001.ht2.srt.rd.rg.ann.vcf -A tab -Ov -o data/102551_S18_L001.ht2.srt.rd.rg.ann.split-vep`
