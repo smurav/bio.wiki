@@ -4,4 +4,4 @@ An ultra-fast all-in-one FASTQ preprocessor
 [Исходный код](https://github.com/OpenGene/fastp)  
 [Контейнер](https://biocontainers.pro/#/tools/fastp)  
 
-`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name fastp quay.io/biocontainers/fastp:0.18.0--hd28b015_0 fastp -i 102551_S18_L001_R1_001.fastq.gz -I 102551_S18_L001_R2_001.fastq.gz -o 102551_S18_L001_R1_001.fp.fq.gz -O 102551_S18_L001_R1_001.fp.fq.gz --adapter_sequence=AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter_sequence_r2=AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT -f 7 -t 4`
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name fastp quay.io/biocontainers/fastp:0.18.0--hd28b015_0 fastp -i /data/102551_S18_L001_R1_001.fastq.gz -I /data/102551_S18_L001_R2_001.fastq.gz -o /data/102551_S18_L001_R1_001.fp.fq.gz -O /data/102551_S18_L001_R2_001.fp.fq.gz --adapter_sequence=AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter_sequence_r2=AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT -f 7 -t 4`
