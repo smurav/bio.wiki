@@ -5,6 +5,7 @@
 [Human Variation Sets](https://www.ncbi.nlm.nih.gov/variation/docs/human_variation_vcf/)  
 [IPD-IMGT/HLA Database](https://www.ebi.ac.uk/ipd/imgt/hla/)  
 [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/)  
+[Central Mutation & SNP Databases](http://www.hgvs.org/central-mutation-snp-databases)  
 
 ## Методики
 [WGS/WES Mapping to Variant Calls](http://www.htslib.org/workflow/#mapping_to_variant)  
