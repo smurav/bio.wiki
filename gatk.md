@@ -103,3 +103,7 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 
 ### [Наличие упоминаний в БД](https://gatkforums.broadinstitute.org/gatk/discussion/1601/how-can-i-prepare-a-fasta-file-to-use-as-reference)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name select broadinstitute/gatk:latest gatk SelectVariants -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -V 102551_S18_L001.ht2.srt.rd.rg.ann.vcf -select 'DB' -o 102551_S18_L001.ht2.srt.rd.rg.ann.db.vcf`
+
+### [VariantsToTable](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_variantutils_VariantsToTable.php)
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name table broadinstitute/gatk:latest gatk VariantsToTable -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -V /data/102551_S18_L001.ht2.srt.rd.rg.ann.vcf -F CHROM -F POS -F ID -F QUAL -F AC -F GT -F AD -O /data/102551_S18_L001.ht2.srt.rd.rg.ann.table
+`
