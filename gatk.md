@@ -99,6 +99,7 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name vep biocontainers/bcftools:v1.9-1-deb_cv1 bcftools +split-vep /data/102551_S18_L001.ht2.srt.rd.rg.ann.vcf -A tab -Ov -o /data/102551_S18_L001.ht2.srt.rd.rg.ann.vep`
 
 ## [Выборака вариантов](https://software.broadinstitute.org/gatk/documentation/article.php?id=1255)  
+[SelectVariants](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_variantutils_SelectVariants.php)    
 
 ### [Наличие упоминаний в БД](https://gatkforums.broadinstitute.org/gatk/discussion/1601/how-can-i-prepare-a-fasta-file-to-use-as-reference)
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name select broadinstitute/gatk:latest gatk CreateSequenceDictionary -R /data/GCA_000001405.15_GRCh38_full_analysis_set.fna -V 102551_S18_L001.ht2.srt.rd.rg.ann.vcf -select 'DB' -o 102551_S18_L001.ht2.srt.rd.rg.ann.db.vcf`
