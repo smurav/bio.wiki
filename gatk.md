@@ -98,7 +98,8 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 ### [Анализ аннотаций](https://samtools.github.io/bcftools/howtos/plugin.split-vep.html)  
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name vep biocontainers/bcftools:v1.9-1-deb_cv1 bcftools +split-vep /data/102551_S18_L001.ht2.srt.rd.rg.ann.vcf -A tab -Ov -o /data/102551_S18_L001.ht2.srt.rd.rg.ann.vep`
 
-## [Выборака вариантов](https://software.broadinstitute.org/gatk/documentation/article.php?id=1255)  
+## [Выборка вариантов](https://software.broadinstitute.org/gatk/documentation/article.php?id=1255)  
+[Методика](http://wiki.bioinformaticsinstitute.ru/wiki/%D0%9E%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2_(variant_calling)#.D0.9E.D0.BF.D1.80.D0.B5.D0.B4.D0.B5.D0.BB.D0.B5.D0.BD.D0.B8.D0.B5_.D0.B2.D0.B0.D1.80.D0.B8.D0.B0.D0.BD.D1.82.D0.BE.D0.B2_.D0.B2_GATK:_.D0.BE.D0.B1.D1.89.D0.B8.D0.B5_.D1.81.D0.BE.D0.BE.D0.B1.D1.80.D0.B0.D0.B6.D0.B5.D0.BD.D0.B8.D1.8F)  
 [SelectVariants](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_variantutils_SelectVariants.php)    
 
 ### [Наличие упоминаний в БД](https://gatkforums.broadinstitute.org/gatk/discussion/1601/how-can-i-prepare-a-fasta-file-to-use-as-reference)
