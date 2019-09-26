@@ -40,7 +40,7 @@ chr6:28,510,120-33,480,577
 ***
 
 [Converting BAM to fastq](http://www.metagenomics.wiki/tools/samtools/converting-bam-to-fastq)  
-`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name bam2fq biocontainers/samtools:v1.7.0_cv4 samtools bam2fq /data/102551_S18_L001.mhc.srt.bam -o /data/102551_S18_L001.mhc.srt.fastq`
+`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name bam2fq biocontainers/samtools:v1.7.0_cv4 samtools bam2fq /data/102551_S18_L001.mhc.srt.bam -1 /data/102551_S18_L001.mhc.R1.fq -2 /data/102551_S18_L001.mhc.R2.fq`
 
-cat 102551_S18_L001.mhc.srt.fastq | grep '^@.*/1$' -A 3 --no-group-separator > 102551_S18_L001.mhc.R1.fq
-cat 102551_S18_L001.mhc.srt.fastq | grep '^@.*/2$' -A 3 --no-group-separator > 102551_S18_L001.mhc.R2.fq
+`cat 102551_S18_L001.mhc.srt.fastq | grep '^@.*/1$' -A 3 --no-group-separator > 102551_S18_L001.mhc.R1.fq`
+`cat 102551_S18_L001.mhc.srt.fastq | grep '^@.*/2$' -A 3 --no-group-separator > 102551_S18_L001.mhc.R2.fq`
