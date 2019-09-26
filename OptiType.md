@@ -6,10 +6,11 @@
 `docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name bai biocontainers/samtools:v1.7.0_cv4 samtools index -@ 4 102551_S18_L001.bt2.srt.rd.rg.rs.bam /data/102551_S18_L001.bt2.srt.rd.rg.rs.bai`  
 
 ### Filter out MHC region from WGS BAM file
-`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name samtools biocontainers/samtools:v1.7.0_cv4 samtools view -F 4 -b 102551_S18_L001.bt2.srt.rd.rg.rs.bam chr6:29940260-33086201 -o 102551_S18_L001.mhc.bam`  
+`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name filter biocontainers/samtools:v1.7.0_cv4 samtools view -F 4 -b 102551_S18_L001.bt2.srt.rd.rg.rs.bam chr6:29940260-33086201 -o 102551_S18_L001.mhc.bam`  
 
-`samtools view -b subject1.bam chr6:29940260-33086201 > subject1.mhc.bam`
-`Sort BAM file and extract pair reads as fastq files`
+### Extract pair reads as fastq files
+`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name bed biocontainers/bedtools:v2.28.0_cv2 bedtools bamtofastq -i 102551_S18_L001.mhc.bam -fq 102551_S18_L001.mhc.R1.fq -fq2 102551_S18_L001.mhc.R2.fq`
+
 `samtools sort -n -l 1 subject1.mhc.bam subject1.mhc.sorted`
 `bedtools bamtofastq -i subject1.mhc.sorted.bam -fq subject1.mhc-end1.fq -fq2 subject1.mhc-end2.fq`
 `User razers3 for filtering out reads as suggested`
