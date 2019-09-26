@@ -3,4 +3,5 @@ Enables high precision Human Leukocyte Antigen (HLA)-typing even. POLYSOLVER use
 [Домашняя страница](https://omictools.com/polysolver-tool)  
 [Исходные коды](https://github.com/researchapps/polysolver)   
 [Работа с контейнером](https://software.broadinstitute.org/cancer/cga/polysolver_run)  
+[Контейнер](https://hub.docker.com/r/sachet/polysolver)  
 
