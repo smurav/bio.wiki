@@ -2,6 +2,9 @@
 [Контейнер](https://hub.docker.com/r/fred2/optitype)  
 [Обработка данных](https://github.com/FRED-2/OptiType/issues/55)
 
+### Индексирование BAM
+`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name bai biocontainers/samtools:v1.7.0_cv4 samtools index -@ 4 102551_S18_L001.bt2.srt.rd.rg.rs.bam /data/102551_S18_L001.bt2.srt.rd.rg.rs.bai`  
+
 ### Filter out MHC region from WGS BAM file
 `docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name samtools biocontainers/samtools:v1.7.0_cv4 samtools view -F 4 -b 102551_S18_L001.bt2.srt.rd.rg.rs.bam chr6:29940260-33086201 -o 102551_S18_L001.mhc.bam`  
 
