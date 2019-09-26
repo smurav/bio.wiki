@@ -30,4 +30,4 @@
 `Finally I'm trying to run the OptiType container on the two fastq files.`
 `docker run -v /home/biodocker:/data/ -t fred2/optitype -i /home/biodocker/subject1.mhc-raz1.fastq /home/biodocker/subject1.mhc-raz2.fastq -d -o /home/biodocker`
 
-`docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name optitype -t fred2/optitype -i /data/102551_S18_L001_R1_001.fp.fq.gz /data/102551_S18_L001_R2_001.fp.fq.gz -d -o /data/`
+`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name optitype -t fred2/optitype -i /data/102551_S18_L001.mhc.R1.fq /data/102551_S18_L001.mhc.R2.fq -d -o /data/`
