@@ -9,6 +9,7 @@ chr6:28,510,120-33,480,577
 
 ### Filter out MHC region from WGS BAM file
 `docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name filter biocontainers/samtools:v1.7.0_cv4 samtools view -F 4 -b 102551_S18_L001.bt2.srt.rd.rg.rs.bam chr6:28510120-33480577 -o 102551_S18_L001.mhc.bam`  
+  
 ~~`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name filter biocontainers/samtools:v1.7.0_cv4 samtools view -F 4 -b 102551_S18_L001.bt2.srt.rd.rg.rs.bam chr6:29940260-33086201 -o 102551_S18_L001.mhc.bam`~~
 
 ### Sort BAM file
@@ -34,3 +35,9 @@ chr6:28,510,120-33,480,577
 `docker run -v /home/biodocker:/data/ -t fred2/optitype -i /home/biodocker/subject1.mhc-raz1.fastq /home/biodocker/subject1.mhc-raz2.fastq -d -o /home/biodocker`
 
 `docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name optitype -t fred2/optitype -i /data/102551_S18_L001.mhc.R1.fq /data/102551_S18_L001.mhc.R2.fq -d -o /data/`
+
+
+***
+
+[Converting BAM to fastq](http://www.metagenomics.wiki/tools/samtools/converting-bam-to-fastq)  
+`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name flagstat biocontainers/samtools:v1.7.0_cv4 samtools bam2fq /data/102551_S18_L001.mhc.srt.bam -o /data/102551_S18_L001.mhc.srt.fastq`
