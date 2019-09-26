@@ -11,6 +11,9 @@
 ### Sort BAM file
 `docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name sort biocontainers/samtools:v1.7.0_cv4 samtools sort -n -l 1 /data/102551_S18_L001.mhc.bam -o /data/102551_S18_L001.mhc.srt.bam`  
 
+### Check
+`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name flagstat biocontainers/samtools:v1.7.0_cv4 samtools flagstat /data/102551_S18_L001.mhc.srt.bam -o /data/102551_S18_L001.mhc.srt.bam.flagstat`
+
 ### Extract pair reads as fastq files
 `docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name bed biocontainers/bedtools:v2.28.0_cv2 bedtools bamtofastq -i 102551_S18_L001.mhc.srt.bam -fq 102551_S18_L001.mhc.R1.fq -fq2 102551_S18_L001.mhc.R2.fq`
 
