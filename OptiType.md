@@ -2,4 +2,22 @@
 [Контейнер](https://hub.docker.com/r/fred2/optitype)  
 [Обработка данных](https://github.com/FRED-2/OptiType/issues/55)
 
+### Filter out MHC region from WGS BAM file
+`docker run -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/data --name samtools biocontainers/samtools:v1.7.0_cv4 samtools view -F 4 -b 102551_S18_L001.bt2.srt.rd.rg.rs.bam chr6:29940260-33086201 -o 102551_S18_L001.mhc.bam`  
+
+`samtools view -b subject1.bam chr6:29940260-33086201 > subject1.mhc.bam`
+`Sort BAM file and extract pair reads as fastq files`
+`samtools sort -n -l 1 subject1.mhc.bam subject1.mhc.sorted`
+`bedtools bamtofastq -i subject1.mhc.sorted.bam -fq subject1.mhc-end1.fq -fq2 subject1.mhc-end2.fq`
+`User razers3 for filtering out reads as suggested`
+`razers3 --percent-identity 90 --max-hits 1 --distance-range 0`
+`--output subject1.mhc-raz1.sam OptiType/data/hla_reference_dna.fasta subject1.mhc-end1.fq`
+`razers3 --percent-identity 90 --max-hits 1 --distance-range 0`
+`--output subject1.mhc-raz2.sam OptiType/data/hla_reference_dna.fasta subject1.mhc-end2.fq`
+`Converting SAM files to fastq`
+`cat subject1.mhc-raz1.sam grep -v ^@ | awk '{print "@""\n"0"\n+\n"1}' > subject1.mhc-raz1.fastq`
+`cat subject1.mhc-raz2.sam grep -v ^@ | awk '{print "@""\n"0"\n+\n"1}' > subject1.mhc-raz2.fastq`
+`Finally I'm trying to run the OptiType container on the two fastq files.`
+`docker run -v /home/biodocker:/data/ -t fred2/optitype -i /home/biodocker/subject1.mhc-raz1.fastq /home/biodocker/subject1.mhc-raz2.fastq -d -o /home/biodocker`
+
 `docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/data --name optitype -t fred2/optitype -i /data/102551_S18_L001_R1_001.fp.fq.gz /data/102551_S18_L001_R2_001.fp.fq.gz -d -o /data/`
