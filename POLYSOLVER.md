@@ -5,3 +5,4 @@ Enables high precision Human Leukocyte Antigen (HLA)-typing even. POLYSOLVER use
 [Работа с контейнером](https://software.broadinstitute.org/cancer/cga/polysolver_run)  
 [Контейнер](https://hub.docker.com/r/sachet/polysolver)  
 
+`docker run --name polysolver -v /media/sergey/Seagate\ Backup\ Plus\ Drive/bio/samples/102551_S18_L001/:/home/docker sachet/polysolver:v4 bash /home/polysolver/scripts/shell_call_hla_type /home/docker/102551_S18_L001.mhc.bam Unknown 1 hg19 STDFQ 0 /home/docker`
