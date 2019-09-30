@@ -18,6 +18,7 @@
 [HLA GENOTYPING SOFTWARE TOOLS](https://omictools.com/hla-typing-category)  
 [GATK-workflow-v1.0.cwl](https://view.commonwl.org/workflows/github.com/FarahZKhan/GATK-CaseStudy/blob/master/CWLv1/GATK-workflow-v1.0.cwl)  
 [The McDonnell Genome Institute](https://github.com/genome)  
+[Bioinformatics Workflow for Whole Genome Sequencing](https://www.cd-genomics.com/bioinformatics-workflow-for-whole-genome-sequencing.html)  
 
 ## База знаний
 [VCF - Variant Call Format](https://software.broadinstitute.org/gatk/documentation/article?id=11005)
