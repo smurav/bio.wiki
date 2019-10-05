@@ -110,4 +110,4 @@ docker run -v /media/sergey/Seagate\ Expansion\ Drive/bio/samples/102551_S18/:/d
 `
 
 ### [LiftoverVcf](https://software.broadinstitute.org/gatk/documentation/tooldocs/current/picard_vcf_LiftoverVcf.php)
-
+[LiftoverVCF chain file for b37 to hg38](https://gatkforums.broadinstitute.org/gatk/discussion/12523/liftovervcf-chain-file-for-b37-to-hg38)
