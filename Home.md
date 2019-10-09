@@ -1,7 +1,8 @@
 ## [[Данные]]
 
 ## Источники
-[Референсный геном](https://www.ncbi.nlm.nih.gov/assembly/?term=GRCh38)  
+[Референсный геном GRCh38.p13](https://www.ncbi.nlm.nih.gov/assembly/?term=GRCh38)  
+[Референсный геном hg38](ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/)  
 [Ensembl 98: Sep 2019 ~ GRCh38.p13](https://www.ensembl.org/info/website/archives/index.html)  
 [Human Variation Sets](https://www.ncbi.nlm.nih.gov/variation/docs/human_variation_vcf/)  
 [ClinVar Variations in VCF Format](https://www.ncbi.nlm.nih.gov/variation/docs/ClinVar_vcf_files/)  
