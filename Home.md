@@ -11,6 +11,7 @@
 [Central Mutation & SNP Databases](http://www.hgvs.org/central-mutation-snp-databases)  
 [snpEff Databases](https://sourceforge.net/projects/snpeff/files/databases/)  
 [Kaviar (Known VARiants)](http://db.systemsbiology.net/kaviar/)  
+[Central Mutation & SNP Databases](http://www.hgvs.org/central-mutation-snp-databases)  
 
 ## Методики
 [WGS/WES Mapping to Variant Calls](http://www.htslib.org/workflow/#mapping_to_variant)  
