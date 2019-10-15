@@ -34,8 +34,8 @@
 [CWL Command Line Tool Description](https://www.commonwl.org/v1.0/CommandLineTool.html)    
 
 ## Обучение
-[Введение в биоинформатику](https://www.coursera.org/learn/bioinformatika/home/welcome)  
-
+[Введение в биоинформатику](https://www.coursera.org/learn/bioinformatika/home/welcome)   
+[Генетика](https://www.coursera.org/learn/nsu-genetics)  
 
 ## [[Инструменты]]
 
