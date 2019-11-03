@@ -1,6 +1,7 @@
 ## [[Данные]]
 
 ## Источники
+[NA12878 Bundle](ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/b37/)  
 [Референсный геном GRCh38.p13](https://www.ncbi.nlm.nih.gov/assembly/?term=GRCh38)  
 [Референсный геном hg38](ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg38/)  
 [Ensembl 98: Sep 2019 ~ GRCh38.p13](https://www.ensembl.org/info/website/archives/index.html)  
